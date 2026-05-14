@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Working files (not deployed)
+_workspace/
+프롬프트*.txt
+녹취록.txt
+
+# Local
+.env
+.env.local
