@@ -12,6 +12,10 @@ _workspace/
 프롬프트*.txt
 녹취록.txt
 
+# Session handoff (local only, never push)
+HANDOFF.md
+RESUME.md
+
 # Local
 .env
 .env.local
